@@ -1342,19 +1342,11 @@
   "https://passageirodeprimeira.com/?p=587377",
   "https://passageirodeprimeira.com/?p=588590",
   "https://passageirodeprimeira.com/?p=587926",
-  "https://passageirodeprimeira.com/?p=587989"
+  "https://passageirodeprimeira.com/?p=587989",
+  "https://pontospravoar.com/?p=153899"
  ],
  "feeds_iniciados": true,
  "recentes": [
-  {
-   "id": "https://pontospravoar.com/?p=153386",
-   "titulo": "Banco do Brasil lança conta global em parceria com a Wise, com saldo em 13 moedas",
-   "link": "https://pontospravoar.com/banco-do-brasil-lanca-conta-global-em-parceria-com-a-wise-com-saldo-em-13-moedas/",
-   "texto": "O Banco do Brasil lançou nesta quarta-feira (2) a Conta BB Global, uma solução digital que permite manter dinheiro em diferentes moedas estrangeiras, fazer conversões de câmbio e realizar pagamentos no exterior com cartão de débito. Integrada ao aplicativo do banco, a novidade foi desenvolvida em parceria com a Wise Platform e será disponibilizada gradualmente…",
-   "fonte": "Pontos pra Voar",
-   "data": "Thu, 03 Dec 2026 12:30:09 +0000",
-   "lido_em": "2026-12-04T00:04-03:00"
-  },
   {
    "id": "https://pontospravoar.com/?p=153414",
    "titulo": "Natal na Livelo! Ganhe até 10 pontos por real gasto em mais de 50 parceiros",
@@ -2425,6 +2417,15 @@
    "fonte": "Passageiro de Primeira",
    "data": "Sat, 05 Dec 2026 20:50:06 +0000",
    "lido_em": "2026-12-05T17:57-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=153899",
+   "titulo": "Alerta de passagens PPV! Confira trechos nacionais a partir de 2.800 pontos + taxas",
+   "link": "https://pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas/",
+   "texto": "Querendo garantir a próxima viagem? Na edição do alerta de passagens deste sábado, nossa equipe reuniu 15 opções de passagens nacionais para você emitir, gastando a partir de 2.800 pontos + taxas. Abaixo, veja as disponibilidades e aproveite antes que os valores sofram alteração. Passagens nacionais com pontos e milhas Na tabela a seguir, mesclamos…",
+   "fonte": "Pontos pra Voar",
+   "data": "Sat, 05 Dec 2026 22:05:02 +0000",
+   "lido_em": "2026-12-05T23:14-03:00"
   }
  ],
  "rotas": [],
@@ -2444,9 +2445,20 @@
  "alertas": [],
  "bot_username": "vm_passagens_bot",
  "painel": {
-  "atualizado": "2026-12-05T17:57-03:00",
+  "atualizado": "2026-12-05T23:14-03:00",
   "bot": "vm_passagens_bot",
   "promocoes": [
+   {
+    "titulo": "Alerta de passagens PPV! Confira trechos nacionais a partir de 2.800 pontos + taxas",
+    "link": "https://pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas/",
+    "fonte": "Pontos pra Voar",
+    "tipo": "indefinido",
+    "preco": null,
+    "milhas": 2800.0,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-05T19:05-03:00"
+   },
    {
     "titulo": "Riyadh Air revela cabines do A321 com suítes de porta na Executiva",
     "link": "https://passageirodeprimeira.com/riyadh-air-revela-cabines-do-a321-com-suites-de-porta-na-executiva/",
