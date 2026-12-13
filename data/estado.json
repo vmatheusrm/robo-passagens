@@ -1587,235 +1587,35 @@
   "https://www.melhoresdestinos.com.br/?post_type=promocao&p=653620",
   "https://www.melhoresdestinos.com.br/?post_type=promocao&p=653622",
   "https://www.melhoresdestinos.com.br/?p=653608",
-  "https://www.melhoresdestinos.com.br/?post_type=promocao&p=653640"
+  "https://www.melhoresdestinos.com.br/?post_type=promocao&p=653640",
+  "https://pontospravoar.com/?p=154680",
+  "https://pontospravoar.com/?p=154476",
+  "https://pontospravoar.com/?p=154689",
+  "https://pontospravoar.com/?p=154879",
+  "https://pontospravoar.com/?p=154528",
+  "https://pontospravoar.com/?p=154914",
+  "https://pontospravoar.com/?p=154486",
+  "https://pontospravoar.com/?p=154905",
+  "https://pontospravoar.com/?p=154503",
+  "https://pontospravoar.com/?p=154913",
+  "https://pontospravoar.com/?p=154952",
+  "https://passageirodeprimeira.com/?p=591122",
+  "https://passageirodeprimeira.com/?p=591160",
+  "https://passageirodeprimeira.com/?p=591161",
+  "https://passageirodeprimeira.com/?p=590955",
+  "https://passageirodeprimeira.com/?p=591253",
+  "https://passageirodeprimeira.com/?p=591301",
+  "https://passageirodeprimeira.com/?p=252981",
+  "https://passageirodeprimeira.com/?p=591315",
+  "https://passageirodeprimeira.com/?p=591324",
+  "https://passageirodeprimeira.com/?p=591237",
+  "https://passageirodeprimeira.com/?p=590840",
+  "https://passageirodeprimeira.com/?p=591011",
+  "https://passageirodeprimeira.com/?p=590437",
+  "https://passageirodeprimeira.com/?p=590584"
  ],
  "feeds_iniciados": true,
  "recentes": [
-  {
-   "id": "https://www.melhoresdestinos.com.br/?p=651950",
-   "titulo": "Entrevista! Japaratinga Lounge Resort revela detalhes de sua nova grande expansão em Alagoas",
-   "link": "https://www.melhoresdestinos.com.br/japaratinga-quartos-casais-piscina-terraco-2028.html",
-   "texto": "O Japaratinga Lounge Resort, resort all inclusive que fica pertinho de Maragogi, no litoral de Alagoas, está crescendo de novo! Está em andamento a terceira ampliação desde que a propriedade foi aberta, em 2019. Com ela, o Japaratinga vai passar de 374 para 554 quartos, um aumento de quase 50%. Em entrevista ao Melhores Destinos,…",
-   "fonte": "Melhores Destinos",
-   "data": "Tue, 08 Dec 2026 23:00:03 +0000",
-   "lido_em": "2026-12-09T16:28-03:00"
-  },
-  {
-   "id": "https://www.melhoresdestinos.com.br/?p=647325",
-   "titulo": "Restaurantes em Porto de Galinhas: tudo que você precisa provar em sua viagem",
-   "link": "https://guia.melhoresdestinos.com.br/onde-comer-em-porto-de-galinhas-restaurantes.html",
-   "texto": "Nos cardápios, não faltam pratos típicos da cozinha nordestina, além de peixes e frutos do mar fresquinhos.",
-   "fonte": "Melhores Destinos",
-   "data": "Wed, 09 Dec 2026 08:00:01 +0000",
-   "lido_em": "2026-12-09T16:28-03:00"
-  },
-  {
-   "id": "https://www.melhoresdestinos.com.br/?post_type=promocao&p=652888",
-   "titulo": "Últimos dias! Cupom exclusivo de 10% OFF para o Beto Carrero com ingressos a partir de R$ 89",
-   "link": "https://www.melhoresdestinos.com.br/promocao/ultimos-dias-cupom-exclusivo-beto-carrero-09dez26",
-   "texto": "Somente até o próximo domingo, você pode aproveitar o nosso cupom exclusivo para economizar 10% no ingresso do maior e melhor parque temático da América Latina. Basta acessar o site oficial do Beto Carrero e aplicar o código MDESTINOS10 no carrinho de compra para obter o desconto. É super fácil! DESCONTO CUPOM LINK 10% OFF…",
-   "fonte": "Melhores Destinos",
-   "data": "Wed, 09 Dec 2026 08:13:57 +0000",
-   "lido_em": "2026-12-09T16:28-03:00"
-  },
-  {
-   "id": "https://www.melhoresdestinos.com.br/?post_type=promocao&p=652991",
-   "titulo": "Flórida! Passagens para Miami a partir de R$ 1.901 com datas na primavera e verão",
-   "link": "https://www.melhoresdestinos.com.br/promocao/florida-passagens-baratas-miami-09dez26",
-   "texto": "Miami combina com dia quente! Praias, calçadões, shoppings abertos, restaurantes e muitos atrativos para você curtir no verão ou na primavera. Encontramos passagem aérea para Miami ou Fort Lauderdale a partir de apenas R$ 1.901 durante estas duas estações, em 2027, ida e volta. Destacamos: os menores valores são para saídas de Santarém e Manaus;…",
-   "fonte": "Melhores Destinos",
-   "data": "Wed, 09 Dec 2026 09:04:03 +0000",
-   "lido_em": "2026-12-09T16:28-03:00"
-  },
-  {
-   "id": "https://www.melhoresdestinos.com.br/?post_type=promocao&p=652997",
-   "titulo": "Pé na areia na Bahia! Voos + diárias no Patachocas Resort, em Morro de São Paulo, a partir de R$ 1.620 por pessoa",
-   "link": "https://www.melhoresdestinos.com.br/promocao/patachocas-pacotes-voos-diarias-1240",
-   "texto": "Que tal passar alguns dias em uma das praias mais bonitas da Bahia? A Zarpo está com ofertas para o Patachocas, em Morro de São Paulo, com pacotes que incluem passagens aéreas de ida e volta e hospedagem a partir de R$ 3.240 por casal, ou R$ 1.620 por pessoa, em acomodação dupla e com…",
-   "fonte": "Melhores Destinos",
-   "data": "Wed, 09 Dec 2026 13:08:28 +0000",
-   "lido_em": "2026-12-09T16:28-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154423",
-   "titulo": "Argentina passa a cobrar taxa de embarque doméstica em dólares",
-   "link": "https://pontospravoar.com/argentina-passa-a-cobrar-taxa-de-embarque-domestica-em-dolares/",
-   "texto": "A taxa de embarque cobrada nos voos domésticos da Argentina passa a custar US$ 9 a partir desta quarta-feira, 9 de dezembro. O valor anterior era de até 5.685 pesos argentinos, aproximadamente US$ 3,70. A mudança vale para partidas nos aeroportos do Grupo A, administrados pela Aeropuertos Argentina. Quais aeroportos argentinos terão a nova taxa?…",
-   "fonte": "Pontos pra Voar",
-   "data": "Wed, 09 Dec 2026 19:30:19 +0000",
-   "lido_em": "2026-12-10T05:33-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=147803",
-   "titulo": "Compartilhando Emissões: Tóquio para Paris em primeira classe com a JAL",
-   "link": "https://pontospravoar.com/compartilhando-emissoes-toquio-paris-primeira-classe-jal/",
-   "texto": "Dando sequência à série “Compartilhando Emissões” aqui no Pontos pra Voar, iremos, no post de hoje, continuar a falar sobre uma série de emissões realizadas pelo leitor Ricardo, sendo, neste post, para uma viagem de Tóquio para Paris, via Helsinki, em primeira classe e na classe executiva da Japan Airlines (JAL) e Finnair (AY), utilizando…",
-   "fonte": "Pontos pra Voar",
-   "data": "Wed, 09 Dec 2026 20:00:39 +0000",
-   "lido_em": "2026-12-10T05:33-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154319",
-   "titulo": "Qantas Frequent Flyer passa a permitir conquista de status sem voar e cria rollover de Status Credits",
-   "link": "https://pontospravoar.com/qantas-frequent-flyer-passa-a-permitir-conquista-de-status-sem-voar-e-cria-rollover-de-status-credits/",
-   "texto": "Maior reformulação de status da história do programa Qantas Frequent Flyer entrou em vigor na terça-feira, com novas formas de acumular Status Credits no dia a dia e possibilidade de carregar parte do saldo excedente para o ano seguinte. Qantas Frequent Flyer A Qantas colocou em vigor uma das maiores mudanças já feitas no Qantas…",
-   "fonte": "Pontos pra Voar",
-   "data": "Wed, 09 Dec 2026 20:30:23 +0000",
-   "lido_em": "2026-12-10T05:33-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154456",
-   "titulo": "Alerta PPV! Confira oportunidades de emissões internacionais a partir de 28 mil milhas Smiles",
-   "link": "https://pontospravoar.com/alerta-ppv-confira-oportunidades-de-emissoes-internacionais-a-partir-de-28-mil-milhas-smiles/",
-   "texto": "Está planejando sua próxima viagem internacional? No Alerta de Passagens PPV de hoje, nossa equipe selecionou diversas oportunidades de emissões para destinos no exterior, com passagens a partir de apenas 28.000 milhas Smiles + taxas. Confira os trechos e as datas disponíveis e aproveite antes que os valores sofram alterações! Passagens internacionais com milhas Smiles…",
-   "fonte": "Pontos pra Voar",
-   "data": "Wed, 09 Dec 2026 21:00:11 +0000",
-   "lido_em": "2026-12-10T05:33-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154339",
-   "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Inter Loop",
-   "link": "https://pontospravoar.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-do-inter-loop/",
-   "texto": "Não perca o prazo! A promoção do Azul Fidelidade em parceria com o Inter Loop, que oferece até 100% de bônus nas transferências de pontos, termina hoje. Além disso, os clientes podem garantir 1.000 pontos bônus na primeira transferência. Confira as condições da campanha e saiba como aproveitar antes que a oferta termine! Azul Fidelidade…",
-   "fonte": "Pontos pra Voar",
-   "data": "Wed, 09 Dec 2026 22:00:58 +0000",
-   "lido_em": "2026-12-10T05:33-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154353",
-   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 9 de dezembro de 2026",
-   "link": "https://pontospravoar.com/radar-ppv-resumo-das-promocoes-de-acumulo-e-transferencia-de-pontos-do-dia-9-de-dezembro-de-2026/",
-   "texto": "Chegamos à metade da semana com novas oportunidades para quem gosta de viajar e economizar! Nesta quarta-feira, reunimos os principais destaques do universo de pontos, milhas e viagens em mais uma edição do Radar PPV. Confira! Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferência de pontos Compra de pontos com desconto…",
-   "fonte": "Pontos pra Voar",
-   "data": "Wed, 09 Dec 2026 23:00:51 +0000",
-   "lido_em": "2026-12-10T05:33-03:00"
-  },
-  {
-   "id": "https://passageirodeprimeira.com/?p=590490",
-   "titulo": "Visa Infinite Private garante status Platinum na SIXT e até 15% de desconto em aluguéis",
-   "link": "https://passageirodeprimeira.com/visa-infinite-private-garante-status-platinum-na-sixt-e-ate-15-de-desconto-em-alugueis/",
-   "texto": "Os clientes do Visa Infinite Private agora têm acesso ao status Platinum do programa SIXT ONE, garantindo até 15% de desconto em aluguéis de veículos e 20% a mais de pontos acumulados. Além disso, é possível realizar upgrades gratuitos de categoria, conforme disponibilidade, e obter 10% de desconto em transfers e serviços de limusine. Aproveite as vantagens em destinos atendidos diretamente pela SIXT e melhore sua experiência de locação. O post Visa Infinite Private garante status Platinum na SIXT e até 15% de desconto em aluguéis apareceu primeiro em Passageiro de Primeira .",
-   "fonte": "Passageiro de Primeira",
-   "data": "Wed, 09 Dec 2026 19:30:23 +0000",
-   "lido_em": "2026-12-10T05:33-03:00"
-  },
-  {
-   "id": "https://passageirodeprimeira.com/?p=590481",
-   "titulo": "Azul Viagens oferece cupom de 20% OFF em pacotes de viagem",
-   "link": "https://passageirodeprimeira.com/azul-viagens-oferece-cupom-20-off-pacotes-viagem/",
-   "texto": "A Azul está oferecendo um cupom de 20% de desconto para utilizar em reservas de pacotes (aéreo + hotéis) da Azul Viagens. A oferta é válida até amanhã (10). O post Azul Viagens oferece cupom de 20% OFF em pacotes de viagem apareceu primeiro em Passageiro de Primeira .",
-   "fonte": "Passageiro de Primeira",
-   "data": "Wed, 09 Dec 2026 20:00:28 +0000",
-   "lido_em": "2026-12-10T05:33-03:00"
-  },
-  {
-   "id": "https://passageirodeprimeira.com/?p=590383",
-   "titulo": "São Paulo para Toronto a partir de 74 mil milhas Smiles ou R$ 1.210 + taxas",
-   "link": "https://passageirodeprimeira.com/sao-paulo-para-toronto-a-partir-74-mil-milhas-smiles-r-1-210-taxas/",
-   "texto": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Em nossas pesquisas, encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Toronto (YYZ). Os voos são operados pela American Airlines e a emissão pode ser feita a partir de 74.100 milhas Smiles ou R$ 1.210,79 + taxas. O post São Paulo para Toronto a partir de 74 mil milhas Smiles ou R$ 1.210 + taxas apareceu primeiro em Passageiro de Primeira .",
-   "fonte": "Passageiro de Primeira",
-   "data": "Wed, 09 Dec 2026 20:40:07 +0000",
-   "lido_em": "2026-12-10T05:33-03:00"
-  },
-  {
-   "id": "https://passageirodeprimeira.com/?p=590287",
-   "titulo": "Lembrete! Último mês para emitir a Passagem Cortesia de clientes Diamante do Azul Fidelidade",
-   "link": "https://passageirodeprimeira.com/lembrete-ultimo-mes-emitir-passagem-cortesia-clientes-diamante-azul-fidelidade/",
-   "texto": "Lembrete! Estamos no último mês para que você, que alcançou o status Diamante ou Diamante Unique no Azul Fidelidade por pontos ou trechos qualificáveis, utilize o benefício da \"Passagem Cortesia\" para um acompanhante, ou também chamado \"Companion Pass\". Vale lembrar que é necessário concluir a emissão das passagens até o dia 31 de dezembro. O post Lembrete! Último mês para emitir a Passagem Cortesia de clientes Diamante do Azul Fidelidade apareceu primeiro em Passageiro de Primeira .",
-   "fonte": "Passageiro de Primeira",
-   "data": "Wed, 09 Dec 2026 21:20:07 +0000",
-   "lido_em": "2026-12-10T05:33-03:00"
-  },
-  {
-   "id": "https://passageirodeprimeira.com/?p=590465",
-   "titulo": "Cathay Pacific abrirá seu primeiro lounge próprio no Terminal 6 do JFK",
-   "link": "https://passageirodeprimeira.com/cathay-pacific-abrira-primeiro-lounge-proprio-terminal-6-jfk/",
-   "texto": "A Cathay Pacific abrirá seu primeiro lounge próprio em Nova York no dia 15 de dezembro de 2026, quando transferirá suas operações para o Terminal 6 do Aeroporto Internacional John F. Kennedy (JFK). O post Cathay Pacific abrirá seu primeiro lounge próprio no Terminal 6 do JFK apareceu primeiro em Passageiro de Primeira .",
-   "fonte": "Passageiro de Primeira",
-   "data": "Wed, 09 Dec 2026 22:00:36 +0000",
-   "lido_em": "2026-12-10T05:33-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154490",
-   "titulo": "Air France confirma nova La Première nos voos diários entre São Paulo e Paris",
-   "link": "https://pontospravoar.com/air-france-confirma-nova-la-premiere-nos-voos-diarios-entre-sao-paulo-e-paris/",
-   "texto": "A nova suíte de primeira classe da Air France, a La Première, começa a voar para São Paulo em fevereiro de 2027. A configuração estará disponível nos voos diários para Paris até abril, quando passará a integrar outra frequência da rota. Quem embarcar em São Paulo com destino a Paris terá duas opções diárias de…",
-   "fonte": "Pontos pra Voar",
-   "data": "Thu, 10 Dec 2026 12:30:30 +0000",
-   "lido_em": "2026-12-10T23:04-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154578",
-   "titulo": "Transfira pontos do Banrisul para o Azul Fidelidade com até 100% de bônus",
-   "link": "https://pontospravoar.com/transfira-pontos-do-banrisul-para-o-azul-fidelidade-com-ate-100-de-bonus/",
-   "texto": "Quem possui pontos no Banrisul já pode aproveitar mais uma oportunidade para aumentar seu saldo no Azul Fidelidade. O programa acaba de lançar uma campanha que oferece até 100% de bônus nas transferências de pontos do parceiro. Confira os detalhes da promoção e saiba como garantir a bonificação! Azul Fidelidade e Banrisul Para esta campanha,…",
-   "fonte": "Pontos pra Voar",
-   "data": "Thu, 10 Dec 2026 13:00:11 +0000",
-   "lido_em": "2026-12-10T23:04-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154445",
-   "titulo": "ANAC quer proibir companhias aéreas de reter parte da tarifa de embarque",
-   "link": "https://pontospravoar.com/anac-quer-proibir-companhias-aereas-de-reter-parte-da-tarifa-de-embarque/",
-   "texto": "A ANAC quer deixar explícito que as companhias não podem descontar valores da tarifa de embarque antes de repassá-los aos aeroportos. A consulta pública também discute a classificação tarifária de voos domésticos operados com aeronaves de matrícula estrangeira. Retenção de tarifa de embarque pelas companhias aéreas A Agência Nacional de Aviação Civil (ANAC) abriu caminho…",
-   "fonte": "Pontos pra Voar",
-   "data": "Thu, 10 Dec 2026 13:30:51 +0000",
-   "lido_em": "2026-12-10T23:04-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154609",
-   "titulo": "Azul Fidelidade e Netshoes oferecem até 16 pontos por real gasto em compras online",
-   "link": "https://pontospravoar.com/azul-fidelidade-e-netshoes-oferecem-ate-16-pontos-por-real-gasto-em-compras-online/",
-   "texto": "Se você está de olho em roupas, tênis ou acessórios esportivos para presentear neste Natal, vale conferir a nova oferta do Azul Fidelidade em parceria com a Netshoes. Até o dia 14 de dezembro, é possível acumular até 16 pontos por real gasto em produtos vendidos e entregues pela própria loja. Confira os detalhes da…",
-   "fonte": "Pontos pra Voar",
-   "data": "Thu, 10 Dec 2026 14:00:33 +0000",
-   "lido_em": "2026-12-10T23:04-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154521",
-   "titulo": "GOL começa a vender nova categoria Premium para voos a partir de 2027",
-   "link": "https://pontospravoar.com/gol-comeca-a-vender-nova-categoria-premium-para-voos-a-partir-de-2027/",
-   "texto": "As vendas da GOL Premium, nova categoria lançada pela companhia, já começaram. Com 12 assentos nas três primeiras fileiras, a GOL Premium terá assento do meio bloqueado, embarque prioritário e serviço de bordo diferenciado. Nova configuração chega a toda a frota de Boeing 737 A GOL começou a vender nesta quarta-feira (9) a categoria GOL…",
-   "fonte": "Pontos pra Voar",
-   "data": "Thu, 10 Dec 2026 14:30:09 +0000",
-   "lido_em": "2026-12-10T23:04-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154622",
-   "titulo": "Smiles muda qualificação, acúmulo de milhas e benefícios em 2027",
-   "link": "https://pontospravoar.com/smiles-muda-qualificacao-acumulo-de-milhas-e-beneficios-em-2027/",
-   "texto": "A Smiles anunciou uma séria de mudanças para 2027: programa cria categorias vitalícias Ouro e Diamante, facilita o acesso ao status Magno por meio de um novo critério e permite usar créditos de upgrade na cabine GOL Premium. Clientes poderão manter Ouro e Diamante para sempre A Smiles vai criar duas categorias vitalícias para clientes…",
-   "fonte": "Pontos pra Voar",
-   "data": "Thu, 10 Dec 2026 15:00:13 +0000",
-   "lido_em": "2026-12-10T23:04-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154625",
-   "titulo": "Só hoje! LATAM Pass oferece 25% de bônus nas transferências do Porto Bank",
-   "link": "https://pontospravoar.com/so-hoje-latam-pass-oferece-25-de-bonus-nas-transferencias-do-porto-bank/",
-   "texto": "O LATAM Pass, em parceria com o Porto Bank, lançou uma campanha de transferência bonificada válida somente hoje, 10 de dezembro. Durante a promoção, os clientes podem garantir 25% de bônus nas transferências de pontos do parceiro. Confira os detalhes da oferta e saiba como aproveitar! LATAM Pass e Porto Bank Para esta campanha, a…",
-   "fonte": "Pontos pra Voar",
-   "data": "Thu, 10 Dec 2026 15:30:32 +0000",
-   "lido_em": "2026-12-10T23:04-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154582",
-   "titulo": "Prorrogou! Smiles oferece até 80% de bônus nas transferências + 77,5% de desconto na compra de milhas",
-   "link": "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-de-bonus-nas-transferencias-775-de-desconto-na-compra-de-milhas/",
-   "texto": "Seguem valendo as promoções da Smiles! O programa prorrogou até o dia 11 de dezembro as campanhas que oferecem até 80% de bônus nas transferências de pontos dos parceiros bancários, exceto Esfera, e 77,5% de desconto na compra de milhas. Se você ainda não aproveitou as ofertas, ganhou mais um dia para turbinar seu saldo…",
-   "fonte": "Pontos pra Voar",
-   "data": "Thu, 10 Dec 2026 16:00:13 +0000",
-   "lido_em": "2026-12-10T23:04-03:00"
-  },
-  {
-   "id": "https://pontospravoar.com/?p=154533",
-   "titulo": "Galeão terá 6,6 milhões de assentos na alta temporada de verão 2026/2027",
-   "link": "https://pontospravoar.com/galeao-66-milhoes-assentos-alta-temporada-verao-2027/",
-   "texto": "O Aeroporto Internacional do Galeão, no Rio de Janeiro, confirmou uma oferta de 6,6 milhões de assentos durante a alta temporada de verão, entre dezembro de 2026 e fevereiro de 2027. O aumento da capacidade será acompanhado por novas rotas e ampliação de frequências em destinos nacionais e internacionais. Do total previsto, aproximadamente 4,1 milhões…",
-   "fonte": "Pontos pra Voar",
-   "data": "Thu, 10 Dec 2026 16:30:57 +0000",
-   "lido_em": "2026-12-10T23:04-03:00"
-  },
   {
    "id": "https://pontospravoar.com/?p=154593",
    "titulo": "Alerta PPV! Confira 15 oportunidades de emissões nacionais a partir de 5.800 milhas Smiles",
@@ -2670,6 +2470,231 @@
    "fonte": "Melhores Destinos",
    "data": "Fri, 11 Dec 2026 21:24:05 +0000",
    "lido_em": "2026-12-12T06:52-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=154680",
+   "titulo": "Aeroporto do Galeão amplia malha internacional em dezembro com novas companhias e rotas",
+   "link": "https://pontospravoar.com/aeroporto-galeao-amplia-malha-internacional-dezembro/",
+   "texto": "Aeroporto do Galeão, no Rio de Janeiro, ampliará sua malha internacional com novas operações da Air Transat e Paranair, além de estreias para Dallas, Lima, Salta e Mendoza ao longo do mês. RIOgaleão O Aeroporto do Galeão terá um mês de dezembro marcado por forte expansão de sua malha internacional. De acordo com o plano…",
+   "fonte": "Pontos pra Voar",
+   "data": "Sat, 12 Dec 2026 11:00:28 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=154476",
+   "titulo": "Aproveite diárias a partir de R$ 130 em hotéis ibis pelo Brasil",
+   "link": "https://pontospravoar.com/aproveite-diarias-130-reais-hoteis-ibis-brasil/",
+   "texto": "Vai viajar e ainda não escolheu onde se hospedar? Nossa equipe reuniu uma seleção de hotéis ibis pelo Brasil, com diárias a partir de R$ 130. São opções em diferentes destinos para quem busca praticidade e economia durante a estadia. Confira os estabelecimentos e planeje sua próxima viagem! Hotéis ibis pelo Brasil Estes são alguns…",
+   "fonte": "Pontos pra Voar",
+   "data": "Sat, 12 Dec 2026 12:00:37 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=154689",
+   "titulo": "Review: The Lounge Internacional no Floripa Airport após a ampliação",
+   "link": "https://pontospravoar.com/review-the-lounge-internacional-aeroporto-florianopolis-ampliacao/",
+   "texto": "Visitamos a The Lounge Internacional do Aeroporto de Florianópolis poucas semanas depois de sua ampliação. Com mais espaço, novo bar, brinquedoteca e boas opções de alimentação e bebidas, a sala ficou muito mais preparada para acompanhar o crescimento dos voos internacionais em Florianópolis. The Lounge Internacional No final de outubro, passamos pela The Lounge Internacional,…",
+   "fonte": "Pontos pra Voar",
+   "data": "Sat, 12 Dec 2026 13:00:56 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=154879",
+   "titulo": "12.12 Livelo: aproveite ofertas de até 30 pontos por real em lojas parceiras",
+   "link": "https://pontospravoar.com/12-12-livelo-aproveite-ofertas-ate-30-pontos-real-lojas-parceiras/",
+   "texto": "A Livelo está com novas oportunidades para quem deseja turbinar o saldo de pontos por meio das compras online. Desta vez, os clientes podem acumular até 30 pontos por real gasto em mais de 90 lojas parceiras. Confira a relação de estabelecimentos participantes, veja as condições de cada oferta e aproveite para ganhar pontos extras…",
+   "fonte": "Pontos pra Voar",
+   "data": "Sat, 12 Dec 2026 14:00:14 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=154528",
+   "titulo": "Vila Galé defende meta de 50 milhões de turistas estrangeiros por ano no Brasil",
+   "link": "https://pontospravoar.com/brasil-meta-50-milhoes-turistas-estrangeiros-vila-gale/",
+   "texto": "O Brasil deveria estabelecer uma meta de receber 50 milhões de turistas estrangeiros por ano. Essa é a avaliação de Jorge Rebelo de Almeida, presidente e fundador do Grupo Vila Galé, uma das principais redes hoteleiras em atuação no país. A declaração foi feita durante a celebração dos 25 anos de presença da empresa portuguesa…",
+   "fonte": "Pontos pra Voar",
+   "data": "Sat, 12 Dec 2026 15:00:48 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=154914",
+   "titulo": "12.12! Ganhe até 17 milhas por real gasto no Shopping Smiles",
+   "link": "https://pontospravoar.com/12-12-ganhe-ate-17-milhas-real-gasto-shopping-smiles/",
+   "texto": "Em comemoração ao 12 do 12, o Shopping Smiles está oferecendo aos seus clientes até 17 milhas por real gasto em compras online. A campanha é válida somente hoje, 12 de dezembro, e você confere os detalhes a seguir. Promoção no Shopping Smiles Polishop O acúmulo turbinado de milhas está estruturado da seguinte forma: 15,5 milhas –…",
+   "fonte": "Pontos pra Voar",
+   "data": "Sat, 12 Dec 2026 16:00:11 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=154486",
+   "titulo": "Nova companhia aérea boliviana prevê voos para o Brasil",
+   "link": "https://pontospravoar.com/cruzair-voos-brasil-sao-paulo-2027/",
+   "texto": "A Cruzair planeja voos para o Brasil a partir de 2027, com São Paulo entre os primeiros destinos internacionais. Veja as rotas previstas, as tarifas anunciadas e o que falta para a companhia começar a operar. O mercado aéreo sul-americano poderá ganhar uma nova opção de ligação com o Brasil em 2027. A Cruzair, companhia…",
+   "fonte": "Pontos pra Voar",
+   "data": "Sat, 12 Dec 2026 18:00:40 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=154905",
+   "titulo": "Clube Premium Livelo: garanta até 382 mil pontos no upgrade até o fim do dia",
+   "link": "https://pontospravoar.com/clube-premium-livelo-garanta-ate-382-mil-pontos-upgrade-ate-fim-dia/",
+   "texto": "Se você está pensando em fazer upgrade para o Clube Premium da Livelo, esta é a hora de conferir a oferta! Os assinantes podem acumular 382mil pontos na modalidade anual ou 377 mil pontos na mensal, mas é preciso aproveitar até o fim do dia de hoje, 12 de dezembro. Veja os detalhes e as…",
+   "fonte": "Pontos pra Voar",
+   "data": "Sat, 12 Dec 2026 18:30:18 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=154503",
+   "titulo": "Achadinhos do PPV Promoções: confira os produtos que bombaram",
+   "link": "https://pontospravoar.com/achadinhos-ppv-promocoes-confira-produtos-bombaram/",
+   "texto": "De produtos para casa a itens de uso pessoal, alguns achadinhos conquistaram os participantes do PPV Promoções. Nesta seleção, mostramos os produtos que mais fizeram sucesso entre os integrantes do grupo. Confira a lista e descubra quais ofertas merecem sua atenção! Produtos mais vendidos da Amazon Produtos mais vendidos do Mercado Livre Quer economizar nas…",
+   "fonte": "Pontos pra Voar",
+   "data": "Sat, 12 Dec 2026 19:00:39 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=154913",
+   "titulo": "Livelo oferece até 382 mil pontos para novos assinantes do Clube Premium",
+   "link": "https://pontospravoar.com/livelo-oferece-ate-382-mil-pontos-novos-assinantes-clube-premium/",
+   "texto": "A Livelo está com uma oferta especial para novas adesões ao Clube Premium. Na campanha, os clientes podem acumular 382 mil pontos na assinatura anual ou 377 mil pontos na modalidade mensal. A oportunidade é válida somente até o fim do dia de hoje, 12 de dezembro. Confira os valores dos planos, as condições da…",
+   "fonte": "Pontos pra Voar",
+   "data": "Sat, 12 Dec 2026 20:00:03 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=154952",
+   "titulo": "Alerta PPV! Resgate passagens nacionais a partir de 2.800 pontos + taxas",
+   "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-nacionais-2800-pontos-taxas/",
+   "texto": "Na edição do alerta de passagens deste sábado, reunimos 15 opções de passagens nacionais para você emitir, gastando a partir de 2.800 pontos + taxas. A seguir, confira as disponibilidades e aproveite. Passagens nacionais com pontos e milhas Na tabela a seguir, mesclamos algumas emissões dos três programas de companhias aéreas nacionais para você aproveitar…",
+   "fonte": "Pontos pra Voar",
+   "data": "Sat, 12 Dec 2026 21:04:30 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=591122",
+   "titulo": "5 voos nacionais a partir de 5 mil milhas Smiles",
+   "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-5-mil-milhas-smiles/",
+   "texto": "Pensando em viajar, mas ainda não conseguiu decidir um destino? Nesta matéria, sugerimos 5 opções de resgates de voos a partir de 5.100 milhas Smiles por trecho. O post 5 voos nacionais a partir de 5 mil milhas Smiles apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 12:00:19 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=591160",
+   "titulo": "12/12 na Amazon! Malas de viagem com até 42% de desconto na Amazon",
+   "link": "https://passageirodeprimeira.com/12-12-na-amazon-malas-de-viagem-com-ate-42-de-desconto-na-amazon/",
+   "texto": "Malas de viagem com até 42% de desconto na Amazon Brasil. Confira algumas oportunidades na matéria e economize. O post 12/12 na Amazon! Malas de viagem com até 42% de desconto na Amazon apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 12:45:24 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=591161",
+   "titulo": "12/12 na Livelo! Ganhe até 12 pontos por real gasto em diversos parceiros",
+   "link": "https://passageirodeprimeira.com/12-12-livelo-ganhe-ate-12-pontos-real-gasto-diversos-parceiros/",
+   "texto": "Neste sábado, a Livelo está oferecendo até 12 pontos por real gasto na Beleza na Web, Coffee++ e mais parceiros. As ofertas são válidas somente hoje (12). Confira! O post 12/12 na Livelo! Ganhe até 12 pontos por real gasto em diversos parceiros apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 13:15:57 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=590955",
+   "titulo": "Último dia para ganhar até 80.000 pontos bônus ao pedir o seu cartão Azul Itaú",
+   "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau/",
+   "texto": "O Itaú está oferecendo uma pontuação bônus turbinada na adesão do cartão dos cartões Azul Itaú Visa Infinite, Azul Itaú Mastercard Skyline ou Azul Itaú Platinum. Na oferta, que é válida até hoje (12), é possível ganhar até 80.000 pontos bônus ao cumprir a meta de gastos. O post Último dia para ganhar até 80.000 pontos bônus ao pedir o seu cartão Azul Itaú apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 14:30:42 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=591253",
+   "titulo": "Mais cupons! Mercado Livre oferece até 20% de desconto em compras",
+   "link": "https://passageirodeprimeira.com/comecou-o-12-12-novos-cupons-do-mercado-livre-com-ate-35-de-desconto-em-compras/",
+   "texto": "[Oferta] Muito bom! O Mercado Livre lançou novos cupons com até 35% de desconto em compras, válidos para categorias selecionadas e com limites variados. As ofertas são válidas por tempo limitado e podem esgotar a qualquer momento. O post Mais cupons! Mercado Livre oferece até 20% de desconto em compras apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 15:10:58 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=591301",
+   "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium – CPM a partir de R$ 24,55",
+   "link": "https://passageirodeprimeira.com/receba-ate-382-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2455/",
+   "texto": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 24,55! Válido também para upgrade. O post Receba até 382.000 pontos ao assinar o Clube Livelo Premium – CPM a partir de R$ 24,55 apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 15:40:12 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=252981",
+   "titulo": "Como utilizar o Visa Infinite Fast Pass no Aeroporto de Guarulhos",
+   "link": "https://passageirodeprimeira.com/visa-infinite-fast-pass/",
+   "texto": "O Visa Fast Pass é uma fila exclusiva de segurança e raio-x para portadores de cartões Visa Infinite cadastrados no Visa Airport Companion. Nessa matéria te mostramos como utilizar o benefício para ter uma melhor experiência na sua passagem pelo Aeroporto de Guarulhos! O post Como utilizar o Visa Infinite Fast Pass no Aeroporto de Guarulhos apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 15:45:29 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=591315",
+   "titulo": "12/12 na LATAM! Passagens em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho",
+   "link": "https://passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383/",
+   "texto": "Alerta de oportunidade! 🚨 A LATAM está oferecendo voos em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho. Os melhores valores estão disponíveis selecionando voos de ida e volta. O post 12/12 na LATAM! Passagens em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 16:31:46 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=591324",
+   "titulo": "Alerta de disponibilidade! Classe Executiva da Delta para o EUA a partir de 162 mil milhas LATAM Pass + taxas",
+   "link": "https://passageirodeprimeira.com/alerta-de-disponibilidade-classe-executiva-da-delta-para-o-eua-a-partir-de-162-mil-milhas-latam-pass-taxas/",
+   "texto": "Encontramos disponibilidade de bilhetes de ida e volta em Classe Executiva entre São Paulo (GRU) e Atlanta (ATL). Os voos são operados pela Delta e a emissão pode ser feita por 162.000 milhas LATAM Pass + taxas através da central de atendimento do programa. O post Alerta de disponibilidade! Classe Executiva da Delta para o EUA a partir de 162 mil milhas LATAM Pass + taxas apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 17:00:27 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=591237",
+   "titulo": "Livelo oferece 20% de desconto em passagens para o Rio de Janeiro",
+   "link": "https://passageirodeprimeira.com/livelo-oferece-20-de-desconto-em-passagens-para-o-rio-de-janeiro/",
+   "texto": "A Livelo está oferecendo 20% de desconto na compra de passagens para o Rio de Janeiro. É necessário utilizar o cupom \"RIO20\" [sem aspas]. A promoção é válida somente hoje (12). O post Livelo oferece 20% de desconto em passagens para o Rio de Janeiro apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 17:30:52 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=590840",
+   "titulo": "IHG One Rewards oferece o dobro de pontos em estadias",
+   "link": "https://passageirodeprimeira.com/ihg-one-rewards-oferece-o-dobro-de-pontos-em-estadias/",
+   "texto": "O IHG One Rewards dá o dobro de pontos, sem limite, a partir da segunda estadia qualificada. Valem hospedagens de 1º de janeiro a 31 de março de 2027. O post IHG One Rewards oferece o dobro de pontos em estadias apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 18:00:26 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=591011",
+   "titulo": "Planejando a próxima viagem? Veja sugestões de resgate para Curaçao, Orlando e muito mais",
+   "link": "https://passageirodeprimeira.com/planejando-a-proxima-viagem-veja-sugestoes-de-resgate-para-curacao-orlando-e-muito-mais/",
+   "texto": "Quer viajar para Curaçao, Orlando e outros destinos incríveis? Nesta matéria, sugerimos opções de resgate de passagens aéreas que foram compartilhadas recentemente nos Grupos de Alerta do PP no WhatsApp, com informações práticas sobre rotas, classes e programas de fidelidade. Não fique de fora e planeje sua próxima aventura! O post Planejando a próxima viagem? Veja sugestões de resgate para Curaçao, Orlando e muito mais apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 18:30:59 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=590437",
+   "titulo": "Delta terá voo diário para Singapura a partir de 2027",
+   "link": "https://passageirodeprimeira.com/delta-tera-voo-diario-para-singapura-a-partir-de-2027/",
+   "texto": "A Delta Air Lines anunciou que irá operar voos diários entre Seattle e Singapura a partir do quarto trimestre de 2027. A nova rota, que terá duração aproximada de 17 horas, será realizada com aeronaves Airbus A350-900 e oferecerá quatro opções de cabine, incluindo a classe executiva Delta One. A operação ainda depende de aprovação governamental e mais detalhes sobre horários e vendas serão divulgados posteriormente. O post Delta terá voo diário para Singapura a partir de 2027 apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 19:30:28 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=590584",
+   "titulo": "Qantas revela lounge internacional renovado no Aeroporto de Sydney",
+   "link": "https://passageirodeprimeira.com/qantas-revela-lounge-internacional-renovado-aeroporto-sydney/",
+   "texto": "A Qantas inaugurou o seu novo lounge internacional no Aeroporto de Sydney (SYD), na Austrália, oferecendo aos clientes um espaço mais amplo para relaxar, instalações premium, novas experiências gastronômicas e o primeiro terraço ao ar livre do aeroporto. O post Qantas revela lounge internacional renovado no Aeroporto de Sydney apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 12 Dec 2026 20:45:57 +0000",
+   "lido_em": "2026-12-12T22:57-03:00"
   }
  ],
  "rotas": [],
@@ -2697,9 +2722,240 @@
  ],
  "bot_username": "vm_passagens_bot",
  "painel": {
-  "atualizado": "2026-12-12T06:52-03:00",
+  "atualizado": "2026-12-12T22:57-03:00",
   "bot": "vm_passagens_bot",
   "promocoes": [
+   {
+    "titulo": "Qantas revela lounge internacional renovado no Aeroporto de Sydney",
+    "link": "https://passageirodeprimeira.com/qantas-revela-lounge-internacional-renovado-aeroporto-sydney/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "internacional",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": false,
+    "bate": false,
+    "publicado": "2026-12-12T17:45-03:00"
+   },
+   {
+    "titulo": "Delta terá voo diário para Singapura a partir de 2027",
+    "link": "https://passageirodeprimeira.com/delta-tera-voo-diario-para-singapura-a-partir-de-2027/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "indefinido",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": false,
+    "bate": false,
+    "publicado": "2026-12-12T16:30-03:00"
+   },
+   {
+    "titulo": "Planejando a próxima viagem? Veja sugestões de resgate para Curaçao, Orlando e muito mais",
+    "link": "https://passageirodeprimeira.com/planejando-a-proxima-viagem-veja-sugestoes-de-resgate-para-curacao-orlando-e-muito-mais/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "internacional",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-12T15:30-03:00"
+   },
+   {
+    "titulo": "IHG One Rewards oferece o dobro de pontos em estadias",
+    "link": "https://passageirodeprimeira.com/ihg-one-rewards-oferece-o-dobro-de-pontos-em-estadias/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "indefinido",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-12T15:00-03:00"
+   },
+   {
+    "titulo": "Livelo oferece 20% de desconto em passagens para o Rio de Janeiro",
+    "link": "https://passageirodeprimeira.com/livelo-oferece-20-de-desconto-em-passagens-para-o-rio-de-janeiro/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "nacional",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-12T14:30-03:00"
+   },
+   {
+    "titulo": "Alerta de disponibilidade! Classe Executiva da Delta para o EUA a partir de 162 mil milhas LATAM Pass + taxas",
+    "link": "https://passageirodeprimeira.com/alerta-de-disponibilidade-classe-executiva-da-delta-para-o-eua-a-partir-de-162-mil-milhas-latam-pass-taxas/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "internacional",
+    "preco": null,
+    "milhas": 162000.0,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-12T14:00-03:00"
+   },
+   {
+    "titulo": "12/12 na LATAM! Passagens em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho",
+    "link": "https://passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "internacional",
+    "preco": 6383.0,
+    "milhas": null,
+    "eh_milhas": false,
+    "bate": false,
+    "publicado": "2026-12-12T13:31-03:00"
+   },
+   {
+    "titulo": "Como utilizar o Visa Infinite Fast Pass no Aeroporto de Guarulhos",
+    "link": "https://passageirodeprimeira.com/visa-infinite-fast-pass/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "nacional",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": false,
+    "bate": false,
+    "publicado": "2026-12-12T12:45-03:00"
+   },
+   {
+    "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium – CPM a partir de R$ 24,55",
+    "link": "https://passageirodeprimeira.com/receba-ate-382-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2455/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "indefinido",
+    "preco": null,
+    "milhas": 382000.0,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-12T12:40-03:00"
+   },
+   {
+    "titulo": "Mais cupons! Mercado Livre oferece até 20% de desconto em compras",
+    "link": "https://passageirodeprimeira.com/comecou-o-12-12-novos-cupons-do-mercado-livre-com-ate-35-de-desconto-em-compras/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "indefinido",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": false,
+    "bate": false,
+    "publicado": "2026-12-12T12:10-03:00"
+   },
+   {
+    "titulo": "Último dia para ganhar até 80.000 pontos bônus ao pedir o seu cartão Azul Itaú",
+    "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "indefinido",
+    "preco": null,
+    "milhas": 80000.0,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-12T11:30-03:00"
+   },
+   {
+    "titulo": "12/12 na Livelo! Ganhe até 12 pontos por real gasto em diversos parceiros",
+    "link": "https://passageirodeprimeira.com/12-12-livelo-ganhe-ate-12-pontos-real-gasto-diversos-parceiros/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "indefinido",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-12T10:15-03:00"
+   },
+   {
+    "titulo": "12/12 na Amazon! Malas de viagem com até 42% de desconto na Amazon",
+    "link": "https://passageirodeprimeira.com/12-12-na-amazon-malas-de-viagem-com-ate-42-de-desconto-na-amazon/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "indefinido",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": false,
+    "bate": false,
+    "publicado": "2026-12-12T09:45-03:00"
+   },
+   {
+    "titulo": "5 voos nacionais a partir de 5 mil milhas Smiles",
+    "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-5-mil-milhas-smiles/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "indefinido",
+    "preco": null,
+    "milhas": 5000.0,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-12T09:00-03:00"
+   },
+   {
+    "titulo": "Alerta PPV! Resgate passagens nacionais a partir de 2.800 pontos + taxas",
+    "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-nacionais-2800-pontos-taxas/",
+    "fonte": "Pontos pra Voar",
+    "tipo": "indefinido",
+    "preco": null,
+    "milhas": 2800.0,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-12T18:04-03:00"
+   },
+   {
+    "titulo": "Livelo oferece até 382 mil pontos para novos assinantes do Clube Premium",
+    "link": "https://pontospravoar.com/livelo-oferece-ate-382-mil-pontos-novos-assinantes-clube-premium/",
+    "fonte": "Pontos pra Voar",
+    "tipo": "bonus",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-12T17:00-03:00"
+   },
+   {
+    "titulo": "Clube Premium Livelo: garanta até 382 mil pontos no upgrade até o fim do dia",
+    "link": "https://pontospravoar.com/clube-premium-livelo-garanta-ate-382-mil-pontos-upgrade-ate-fim-dia/",
+    "fonte": "Pontos pra Voar",
+    "tipo": "bonus",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-12T15:30-03:00"
+   },
+   {
+    "titulo": "Nova companhia aérea boliviana prevê voos para o Brasil",
+    "link": "https://pontospravoar.com/cruzair-voos-brasil-sao-paulo-2027/",
+    "fonte": "Pontos pra Voar",
+    "tipo": "internacional",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": false,
+    "bate": false,
+    "publicado": "2026-12-12T15:00-03:00"
+   },
+   {
+    "titulo": "12.12! Ganhe até 17 milhas por real gasto no Shopping Smiles",
+    "link": "https://pontospravoar.com/12-12-ganhe-ate-17-milhas-real-gasto-shopping-smiles/",
+    "fonte": "Pontos pra Voar",
+    "tipo": "bonus",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-12T13:00-03:00"
+   },
+   {
+    "titulo": "12.12 Livelo: aproveite ofertas de até 30 pontos por real em lojas parceiras",
+    "link": "https://pontospravoar.com/12-12-livelo-aproveite-ofertas-ate-30-pontos-real-lojas-parceiras/",
+    "fonte": "Pontos pra Voar",
+    "tipo": "bonus",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-12T11:00-03:00"
+   },
+   {
+    "titulo": "Review: The Lounge Internacional no Floripa Airport após a ampliação",
+    "link": "https://pontospravoar.com/review-the-lounge-internacional-aeroporto-florianopolis-ampliacao/",
+    "fonte": "Pontos pra Voar",
+    "tipo": "internacional",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": false,
+    "bate": false,
+    "publicado": "2026-12-12T10:00-03:00"
+   },
    {
     "titulo": "Voe em dezembro! Cupom exclusivo de 10% OFF em voos na Gol – inclusive para semana de Natal e Ano Novo",
     "link": "https://www.melhoresdestinos.com.br/promocao/desconto-voos-dezembro-gol-10-off-cupom",
@@ -3458,237 +3714,6 @@
     "eh_milhas": true,
     "bate": false,
     "publicado": "2026-12-10T14:00-03:00"
-   },
-   {
-    "titulo": "Prorrogou! Smiles oferece até 80% de bônus nas transferências + 77,5% de desconto na compra de milhas",
-    "link": "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-de-bonus-nas-transferencias-775-de-desconto-na-compra-de-milhas/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "bonus",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": true,
-    "bate": false,
-    "publicado": "2026-12-10T13:00-03:00"
-   },
-   {
-    "titulo": "Só hoje! LATAM Pass oferece 25% de bônus nas transferências do Porto Bank",
-    "link": "https://pontospravoar.com/so-hoje-latam-pass-oferece-25-de-bonus-nas-transferencias-do-porto-bank/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "indefinido",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": true,
-    "bate": false,
-    "publicado": "2026-12-10T12:30-03:00"
-   },
-   {
-    "titulo": "Smiles muda qualificação, acúmulo de milhas e benefícios em 2027",
-    "link": "https://pontospravoar.com/smiles-muda-qualificacao-acumulo-de-milhas-e-beneficios-em-2027/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "indefinido",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": true,
-    "bate": false,
-    "publicado": "2026-12-10T12:00-03:00"
-   },
-   {
-    "titulo": "GOL começa a vender nova categoria Premium para voos a partir de 2027",
-    "link": "https://pontospravoar.com/gol-comeca-a-vender-nova-categoria-premium-para-voos-a-partir-de-2027/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "indefinido",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-10T11:30-03:00"
-   },
-   {
-    "titulo": "Azul Fidelidade e Netshoes oferecem até 16 pontos por real gasto em compras online",
-    "link": "https://pontospravoar.com/azul-fidelidade-e-netshoes-oferecem-ate-16-pontos-por-real-gasto-em-compras-online/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "indefinido",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": true,
-    "bate": false,
-    "publicado": "2026-12-10T11:00-03:00"
-   },
-   {
-    "titulo": "ANAC quer proibir companhias aéreas de reter parte da tarifa de embarque",
-    "link": "https://pontospravoar.com/anac-quer-proibir-companhias-aereas-de-reter-parte-da-tarifa-de-embarque/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "indefinido",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-10T10:30-03:00"
-   },
-   {
-    "titulo": "Transfira pontos do Banrisul para o Azul Fidelidade com até 100% de bônus",
-    "link": "https://pontospravoar.com/transfira-pontos-do-banrisul-para-o-azul-fidelidade-com-ate-100-de-bonus/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "indefinido",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": true,
-    "bate": false,
-    "publicado": "2026-12-10T10:00-03:00"
-   },
-   {
-    "titulo": "Air France confirma nova La Première nos voos diários entre São Paulo e Paris",
-    "link": "https://pontospravoar.com/air-france-confirma-nova-la-premiere-nos-voos-diarios-entre-sao-paulo-e-paris/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "internacional",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-10T09:30-03:00"
-   },
-   {
-    "titulo": "Cathay Pacific abrirá seu primeiro lounge próprio no Terminal 6 do JFK",
-    "link": "https://passageirodeprimeira.com/cathay-pacific-abrira-primeiro-lounge-proprio-terminal-6-jfk/",
-    "fonte": "Passageiro de Primeira",
-    "tipo": "internacional",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-09T19:00-03:00"
-   },
-   {
-    "titulo": "Lembrete! Último mês para emitir a Passagem Cortesia de clientes Diamante do Azul Fidelidade",
-    "link": "https://passageirodeprimeira.com/lembrete-ultimo-mes-emitir-passagem-cortesia-clientes-diamante-azul-fidelidade/",
-    "fonte": "Passageiro de Primeira",
-    "tipo": "indefinido",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": true,
-    "bate": false,
-    "publicado": "2026-12-09T18:20-03:00"
-   },
-   {
-    "titulo": "São Paulo para Toronto a partir de 74 mil milhas Smiles ou R$ 1.210 + taxas",
-    "link": "https://passageirodeprimeira.com/sao-paulo-para-toronto-a-partir-74-mil-milhas-smiles-r-1-210-taxas/",
-    "fonte": "Passageiro de Primeira",
-    "tipo": "internacional",
-    "preco": 1210.0,
-    "milhas": 74000.0,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-09T17:40-03:00"
-   },
-   {
-    "titulo": "Azul Viagens oferece cupom de 20% OFF em pacotes de viagem",
-    "link": "https://passageirodeprimeira.com/azul-viagens-oferece-cupom-20-off-pacotes-viagem/",
-    "fonte": "Passageiro de Primeira",
-    "tipo": "indefinido",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-09T17:00-03:00"
-   },
-   {
-    "titulo": "Visa Infinite Private garante status Platinum na SIXT e até 15% de desconto em aluguéis",
-    "link": "https://passageirodeprimeira.com/visa-infinite-private-garante-status-platinum-na-sixt-e-ate-15-de-desconto-em-alugueis/",
-    "fonte": "Passageiro de Primeira",
-    "tipo": "indefinido",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-09T16:30-03:00"
-   },
-   {
-    "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 9 de dezembro de 2026",
-    "link": "https://pontospravoar.com/radar-ppv-resumo-das-promocoes-de-acumulo-e-transferencia-de-pontos-do-dia-9-de-dezembro-de-2026/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "bonus",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": true,
-    "bate": false,
-    "publicado": "2026-12-09T20:00-03:00"
-   },
-   {
-    "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Inter Loop",
-    "link": "https://pontospravoar.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-do-inter-loop/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "indefinido",
-    "preco": null,
-    "milhas": 1000.0,
-    "eh_milhas": true,
-    "bate": false,
-    "publicado": "2026-12-09T19:00-03:00"
-   },
-   {
-    "titulo": "Alerta PPV! Confira oportunidades de emissões internacionais a partir de 28 mil milhas Smiles",
-    "link": "https://pontospravoar.com/alerta-ppv-confira-oportunidades-de-emissoes-internacionais-a-partir-de-28-mil-milhas-smiles/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "internacional",
-    "preco": null,
-    "milhas": 28000.0,
-    "eh_milhas": true,
-    "bate": false,
-    "publicado": "2026-12-09T18:00-03:00"
-   },
-   {
-    "titulo": "Qantas Frequent Flyer passa a permitir conquista de status sem voar e cria rollover de Status Credits",
-    "link": "https://pontospravoar.com/qantas-frequent-flyer-passa-a-permitir-conquista-de-status-sem-voar-e-cria-rollover-de-status-credits/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "indefinido",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-09T17:30-03:00"
-   },
-   {
-    "titulo": "Compartilhando Emissões: Tóquio para Paris em primeira classe com a JAL",
-    "link": "https://pontospravoar.com/compartilhando-emissoes-toquio-paris-primeira-classe-jal/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "internacional",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-09T17:00-03:00"
-   },
-   {
-    "titulo": "Argentina passa a cobrar taxa de embarque doméstica em dólares",
-    "link": "https://pontospravoar.com/argentina-passa-a-cobrar-taxa-de-embarque-domestica-em-dolares/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "internacional",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-09T16:30-03:00"
-   },
-   {
-    "titulo": "Pé na areia na Bahia! Voos + diárias no Patachocas Resort, em Morro de São Paulo, a partir de R$ 1.620 por pessoa",
-    "link": "https://www.melhoresdestinos.com.br/promocao/patachocas-pacotes-voos-diarias-1240",
-    "fonte": "Melhores Destinos",
-    "tipo": "nacional",
-    "preco": 1620.0,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-09T10:08-03:00"
-   },
-   {
-    "titulo": "Flórida! Passagens para Miami a partir de R$ 1.901 com datas na primavera e verão",
-    "link": "https://www.melhoresdestinos.com.br/promocao/florida-passagens-baratas-miami-09dez26",
-    "fonte": "Melhores Destinos",
-    "tipo": "internacional",
-    "preco": 1901.0,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-09T06:04-03:00"
    }
   ],
   "fontes": {
