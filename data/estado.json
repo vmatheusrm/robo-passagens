@@ -1724,28 +1724,12 @@
   "https://passageirodeprimeira.com/?p=592017",
   "https://passageirodeprimeira.com/?p=592065",
   "https://passageirodeprimeira.com/?p=591634",
-  "https://passageirodeprimeira.com/?p=590923"
+  "https://passageirodeprimeira.com/?p=590923",
+  "https://pontospravoar.com/?p=155195",
+  "https://passageirodeprimeira.com/?p=591726"
  ],
  "feeds_iniciados": true,
  "recentes": [
-  {
-   "id": "https://passageirodeprimeira.com/?p=252981",
-   "titulo": "Como utilizar o Visa Infinite Fast Pass no Aeroporto de Guarulhos",
-   "link": "https://passageirodeprimeira.com/visa-infinite-fast-pass/",
-   "texto": "O Visa Fast Pass é uma fila exclusiva de segurança e raio-x para portadores de cartões Visa Infinite cadastrados no Visa Airport Companion. Nessa matéria te mostramos como utilizar o benefício para ter uma melhor experiência na sua passagem pelo Aeroporto de Guarulhos! O post Como utilizar o Visa Infinite Fast Pass no Aeroporto de Guarulhos apareceu primeiro em Passageiro de Primeira .",
-   "fonte": "Passageiro de Primeira",
-   "data": "Sat, 12 Dec 2026 15:45:29 +0000",
-   "lido_em": "2026-12-12T22:57-03:00"
-  },
-  {
-   "id": "https://passageirodeprimeira.com/?p=591315",
-   "titulo": "12/12 na LATAM! Passagens em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho",
-   "link": "https://passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383/",
-   "texto": "Alerta de oportunidade! 🚨 A LATAM está oferecendo voos em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho. Os melhores valores estão disponíveis selecionando voos de ida e volta. O post 12/12 na LATAM! Passagens em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho apareceu primeiro em Passageiro de Primeira .",
-   "fonte": "Passageiro de Primeira",
-   "data": "Sat, 12 Dec 2026 16:31:46 +0000",
-   "lido_em": "2026-12-12T22:57-03:00"
-  },
   {
    "id": "https://passageirodeprimeira.com/?p=591324",
    "titulo": "Alerta de disponibilidade! Classe Executiva da Delta para o EUA a partir de 162 mil milhas LATAM Pass + taxas",
@@ -2807,6 +2791,24 @@
    "fonte": "Passageiro de Primeira",
    "data": "Tue, 15 Dec 2026 22:10:51 +0000",
    "lido_em": "2026-12-15T19:14-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=155195",
+   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 15 de dezembro de 2026",
+   "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-15-dezembro-2026/",
+   "texto": "A semana segue com novidades para quem acompanha o universo de pontos, milhas e viagens! Nesta terça-feira, reunimos as principais oportunidades do dia para você ficar por dentro das ofertas. Acompanhe o Radar PPV! Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferência de pontos Compra de pontos com desconto Compra de…",
+   "fonte": "Pontos pra Voar",
+   "data": "Tue, 15 Dec 2026 23:00:27 +0000",
+   "lido_em": "2026-12-16T06:53-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=591726",
+   "titulo": "Novidade! As melhores oportunidades da Amazon e do Mercado Livre de graça no seu WhatsApp",
+   "link": "https://passageirodeprimeira.com/novidade-as-melhores-oportunidades-da-amazon-e-do-mercado-livre-de-graca-no-seu-whatsapp/",
+   "texto": "Muito bom! O grupos.promo agora oferece grupos gratuitos no WhatsApp com as melhores oportunidades da Amazon e do Mercado Livre. São quatro grupos exclusivos para você economizar com cupons e ofertas selecionadas, tudo de graça e sem spam. O post Novidade! As melhores oportunidades da Amazon e do Mercado Livre de graça no seu WhatsApp apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Tue, 15 Dec 2026 22:30:19 +0000",
+   "lido_em": "2026-12-16T06:53-03:00"
   }
  ],
  "rotas": [],
@@ -2834,9 +2836,31 @@
  ],
  "bot_username": "vm_passagens_bot",
  "painel": {
-  "atualizado": "2026-12-15T19:14-03:00",
+  "atualizado": "2026-12-16T06:53-03:00",
   "bot": "vm_passagens_bot",
   "promocoes": [
+   {
+    "titulo": "Novidade! As melhores oportunidades da Amazon e do Mercado Livre de graça no seu WhatsApp",
+    "link": "https://passageirodeprimeira.com/novidade-as-melhores-oportunidades-da-amazon-e-do-mercado-livre-de-graca-no-seu-whatsapp/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "indefinido",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": false,
+    "bate": false,
+    "publicado": "2026-12-15T19:30-03:00"
+   },
+   {
+    "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 15 de dezembro de 2026",
+    "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-15-dezembro-2026/",
+    "fonte": "Pontos pra Voar",
+    "tipo": "bonus",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-15T20:00-03:00"
+   },
    {
     "titulo": "É Natal no PP! Ganhe 3 meses grátis de Alertas de Viagem",
     "link": "https://passageirodeprimeira.com/alertas-de-viagem-no-natal-3-meses-gratis/",
@@ -3914,28 +3938,6 @@
     "eh_milhas": true,
     "bate": false,
     "publicado": "2026-12-12T14:00-03:00"
-   },
-   {
-    "titulo": "12/12 na LATAM! Passagens em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho",
-    "link": "https://passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383/",
-    "fonte": "Passageiro de Primeira",
-    "tipo": "internacional",
-    "preco": 6383.0,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-12T13:31-03:00"
-   },
-   {
-    "titulo": "Como utilizar o Visa Infinite Fast Pass no Aeroporto de Guarulhos",
-    "link": "https://passageirodeprimeira.com/visa-infinite-fast-pass/",
-    "fonte": "Passageiro de Primeira",
-    "tipo": "nacional",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-12T12:45-03:00"
    }
   ],
   "fontes": {
