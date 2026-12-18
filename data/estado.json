@@ -1821,19 +1821,11 @@
   "https://passageirodeprimeira.com/?p=592968",
   "https://passageirodeprimeira.com/?p=592926",
   "https://passageirodeprimeira.com/?p=592989",
-  "https://passageirodeprimeira.com/?p=592917"
+  "https://passageirodeprimeira.com/?p=592917",
+  "https://pontospravoar.com/?p=155419"
  ],
  "feeds_iniciados": true,
  "recentes": [
-  {
-   "id": "https://pontospravoar.com/?p=154498",
-   "titulo": "Viaje protegido e economize com os planos da Assist Card",
-   "link": "https://pontospravoar.com/viaje-protegido-economize-planos-assist-card/",
-   "texto": "O seguro viagem é um item importante no planejamento de qualquer viagem, e encontrar uma boa oferta faz toda a diferença. Com a Assist Card, é possível garantir até 60% de desconto na contratação de planos selecionados e ainda aproveitar benefícios da parceria com o Pontos Pra Voar PPV, incluindo a possibilidade de acumular pontos…",
-   "fonte": "Pontos pra Voar",
-   "data": "Tue, 15 Dec 2026 22:00:28 +0000",
-   "lido_em": "2026-12-15T19:14-03:00"
-  },
   {
    "id": "https://passageirodeprimeira.com/?p=591695",
    "titulo": "Azul recebe segundo Airbus A330neo de fábrica e amplia frota própria",
@@ -2904,6 +2896,15 @@
    "fonte": "Passageiro de Primeira",
    "data": "Thu, 17 Dec 2026 21:40:10 +0000",
    "lido_em": "2026-12-17T20:00-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=155419",
+   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 17 de dezembro de 2026",
+   "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-17-dezembro-2026/",
+   "texto": "Mais um dia de oportunidades para quem quer viajar pagando menos! Nossa equipe reuniu as principais novidades sobre pontos, milhas e viagens para você acompanhar tudo em mais um Radar PPV. Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferência de pontos Compra de pontos com desconto Compra de pontos com bônus…",
+   "fonte": "Pontos pra Voar",
+   "data": "Thu, 17 Dec 2026 23:00:48 +0000",
+   "lido_em": "2026-12-17T23:09-03:00"
   }
  ],
  "rotas": [],
@@ -2931,9 +2932,20 @@
  ],
  "bot_username": "vm_passagens_bot",
  "painel": {
-  "atualizado": "2026-12-17T20:00-03:00",
+  "atualizado": "2026-12-17T23:09-03:00",
   "bot": "vm_passagens_bot",
   "promocoes": [
+   {
+    "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 17 de dezembro de 2026",
+    "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-17-dezembro-2026/",
+    "fonte": "Pontos pra Voar",
+    "tipo": "bonus",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-17T20:00-03:00"
+   },
    {
     "titulo": "Até amanhã! Cartão Azul Itaú reduz meta de gastos para zerar anuidade e oferece até 40 mil pontos em novas adesões",
     "link": "https://passageirodeprimeira.com/ate-amanha-cartao-azul-itau-reduz-meta-de-gastos-para-zerar-anuidade-e-oferece-ate-40-mil-pontos-em-novas-adesoes/",
@@ -4044,17 +4056,6 @@
     "eh_milhas": false,
     "bate": false,
     "publicado": "2026-12-15T08:00-03:00"
-   },
-   {
-    "titulo": "Viaje protegido e economize com os planos da Assist Card",
-    "link": "https://pontospravoar.com/viaje-protegido-economize-planos-assist-card/",
-    "fonte": "Pontos pra Voar",
-    "tipo": "indefinido",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-15T19:00-03:00"
    }
   ],
   "fontes": {
