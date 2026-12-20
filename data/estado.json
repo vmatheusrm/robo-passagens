@@ -1896,19 +1896,11 @@
   "https://pontospravoar.com/?p=156186",
   "https://passageirodeprimeira.com/?p=592751",
   "https://passageirodeprimeira.com/?p=591905",
-  "https://passageirodeprimeira.com/?p=592328"
+  "https://passageirodeprimeira.com/?p=592328",
+  "https://passageirodeprimeira.com/?p=592117"
  ],
  "feeds_iniciados": true,
  "recentes": [
-  {
-   "id": "https://www.melhoresdestinos.com.br/?p=653226",
-   "titulo": "Oficial! Ministério do Turismo revela os destinos mais bem avaliados do Nordeste; veja quais são",
-   "link": "https://www.melhoresdestinos.com.br/destinos-nordeste-aprovacao-turistas.html",
-   "texto": "Praias paradisíacas, boa gastronomia e hospedagens que te deixam à vontade! Uma pesquisa inédita divulgada pelo Ministério do Turismo revelou que alguns destinos do Nordeste alcançaram até 100% de avaliações positivas em diferentes quesitos turísticos. A Pesquisa Nacional de Demanda Turística (PNDT) ouviu 8.128 viajantes em 18 destinos dos nove estados nordestinos. O Melhores Destinos…",
-   "fonte": "Melhores Destinos",
-   "data": "Wed, 16 Dec 2026 19:35:29 +0000",
-   "lido_em": "2026-12-16T22:22-03:00"
-  },
   {
    "id": "https://www.melhoresdestinos.com.br/?post_type=promocao&p=654450",
    "titulo": "Itália 🇮🇹 Passagens aéreas para Milão, Roma e outras cidades a partir de R$ 3.565 ida e volta",
@@ -2979,6 +2971,15 @@
    "fonte": "Passageiro de Primeira",
    "data": "Sat, 19 Dec 2026 21:10:56 +0000",
    "lido_em": "2026-12-19T18:59-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=592117",
+   "titulo": "American Airlines faz parceria com DoorDash e permite acumular milhas AAdvantage em pedidos de delivery",
+   "link": "https://passageirodeprimeira.com/american-airlines-faz-parceria-com-doordash-e-permite-acumular-milhas-aadvantage-em-pedidos-de-delivery/",
+   "texto": "A American Airlines anunciou uma parceria com o DoorDash que permite acumular milhas AAdvantage em pedidos de delivery. Membros elegíveis nos Estados Unidos ganham 1 milha e 1 Loyalty Point para cada dólar gasto, além de um bônus de 2.000 milhas para novos usuários que realizarem um pedido mínimo de US$ 20. A vinculação das contas pode ser feita pelo site ou aplicativo da companhia. O post American Airlines faz parceria com DoorDash e permite acumular milhas AAdvantage em pedidos de delivery apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Sat, 19 Dec 2026 22:00:49 +0000",
+   "lido_em": "2026-12-19T21:49-03:00"
   }
  ],
  "rotas": [],
@@ -3006,9 +3007,20 @@
  ],
  "bot_username": "vm_passagens_bot",
  "painel": {
-  "atualizado": "2026-12-19T18:59-03:00",
+  "atualizado": "2026-12-19T21:49-03:00",
   "bot": "vm_passagens_bot",
   "promocoes": [
+   {
+    "titulo": "American Airlines faz parceria com DoorDash e permite acumular milhas AAdvantage em pedidos de delivery",
+    "link": "https://passageirodeprimeira.com/american-airlines-faz-parceria-com-doordash-e-permite-acumular-milhas-aadvantage-em-pedidos-de-delivery/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "internacional",
+    "preco": null,
+    "milhas": 2000.0,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-19T19:00-03:00"
+   },
    {
     "titulo": "Asiana Airlines realiza últimos voos e encerra 38 anos de história antes de integração à Korean Air",
     "link": "https://passageirodeprimeira.com/asiana-airlines-realiza-ultimos-voos-e-encerra-38-anos-de-historia-antes-de-integracao-a-korean-air/",
