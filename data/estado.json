@@ -2035,37 +2035,13 @@
   "https://www.melhoresdestinos.com.br/?p=655517",
   "https://www.melhoresdestinos.com.br/?p=655314",
   "https://www.melhoresdestinos.com.br/?p=654706",
-  "https://www.melhoresdestinos.com.br/?p=655599"
+  "https://www.melhoresdestinos.com.br/?p=655599",
+  "https://pontospravoar.com/?p=156671",
+  "https://pontospravoar.com/?p=156718",
+  "https://pontospravoar.com/?p=156521"
  ],
  "feeds_iniciados": true,
  "recentes": [
-  {
-   "id": "https://pontospravoar.com/?p=156239",
-   "titulo": "Complicou! Semana do Milheiro – 14 a 20 de dezembro",
-   "link": "https://pontospravoar.com/complicou-semana-milheiro-14-a-20-dezembro/",
-   "texto": "Chegamos à antepenúltima disputa de 2026 (tem a publicada em 3 de janeiro de 2027 para finalizar e o placar está apertadíssimo. E dessa vez, entre as confraternizações, compras de presentes de última hora e já pensando no ano que vem (depois de falar 183 vezes nos últimos dias de algo que aconteceram esse ano…",
-   "fonte": "Pontos pra Voar",
-   "data": "Sun, 20 Dec 2026 21:00:51 +0000",
-   "lido_em": "2026-12-20T20:57-03:00"
-  },
-  {
-   "id": "https://passageirodeprimeira.com/?p=592943",
-   "titulo": "United Airlines estreará Airbus A321 Coastliner para voos transcontinentais em janeiro",
-   "link": "https://passageirodeprimeira.com/united-airlines-estreara-airbus-a321-coastliner-voos-transcontinentais-janeiro/",
-   "texto": "A United Airlines irá estrear oficialmente o seu novo Airbus A321 Coastliner no dia 7 de janeiro de 2027. A aeronave, anunciada em março de 2026, foi projetada exclusivamente para voos transcontinentais. Até o começo do ano, a companhia aérea espera ter sete Coastliners na frota e 50 até 2029. O post United Airlines estreará Airbus A321 Coastliner para voos transcontinentais em janeiro apareceu primeiro em Passageiro de Primeira .",
-   "fonte": "Passageiro de Primeira",
-   "data": "Sun, 20 Dec 2026 21:10:13 +0000",
-   "lido_em": "2026-12-20T20:57-03:00"
-  },
-  {
-   "id": "https://passageirodeprimeira.com/?p=592242",
-   "titulo": "Iberia revela menu de Natal com até 100 mil Avios em fatias de roscón",
-   "link": "https://passageirodeprimeira.com/iberia-revela-menu-de-natal-com-ate-100-mil-avios-em-fatias-de-roscon/",
-   "texto": "A Iberia preparou menus natalinos, presentes, uvas no Réveillon e roscón com prêmios em Avios para os passageiros. As salas VIP em Madri também têm programação especial. O post Iberia revela menu de Natal com até 100 mil Avios em fatias de roscón apareceu primeiro em Passageiro de Primeira .",
-   "fonte": "Passageiro de Primeira",
-   "data": "Sun, 20 Dec 2026 22:05:54 +0000",
-   "lido_em": "2026-12-20T20:57-03:00"
-  },
   {
    "id": "https://pontospravoar.com/?p=156279",
    "titulo": "Acaba hoje! Azul Fidelidade oferece até 11 pontos por real gasto no Magalu",
@@ -3118,6 +3094,33 @@
    "fonte": "Melhores Destinos",
    "data": "Wed, 23 Dec 2026 20:07:34 +0000",
    "lido_em": "2026-12-23T18:59-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=156671",
+   "titulo": "Novo terminal de Congonhas terá complexo gastronômico",
+   "link": "https://pontospravoar.com/novo-terminal-de-congonhas-tera-complexo-gastronomico/",
+   "texto": "Quem passa pelo Aeroporto de Congonhas sabe que a espera pelo embarque costuma incluir diversas filas: no check-in, para inspeção, nos restaurantes e serviços, além de poucas variedades de opções; mas isso deve mudar em breve com o novo terminal, previsto para 2028. A Aena anunciou as operadoras e as marcas que ocuparão o complexo…",
+   "fonte": "Pontos pra Voar",
+   "data": "Wed, 23 Dec 2026 22:00:17 +0000",
+   "lido_em": "2026-12-23T23:26-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=156718",
+   "titulo": "Últimas horas! Sam’s Club oferece 50% de desconto na assinatura anual e cupom de R$ 70 OFF",
+   "link": "https://pontospravoar.com/ultimas-horas-sams-club-oferece-50-de-desconto-na-assinatura-anual-e-cupom-de-r-70-off/",
+   "texto": "Últimas horas para aproveitar a oferta de Natal do Sam’s Club! Em parceria com o Pontos pra Voar, o clube de compras está oferecendo 50% de desconto na assinatura anual, além de um cupom de R$ 70 OFF em compras e um adicional totalmente gratuito. Confira as condições e garanta os benefícios antes que a…",
+   "fonte": "Pontos pra Voar",
+   "data": "Wed, 23 Dec 2026 22:30:36 +0000",
+   "lido_em": "2026-12-23T23:26-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=156521",
+   "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 23 de dezembro de 2026",
+   "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-23-dezembro-2026/",
+   "texto": "A quarta-feira chegou e o Natal está cada vez mais perto! Enquanto os preparativos para as festas entram na reta final, seguimos de olho nas principais novidades sobre pontos, milhas e viagens. Confira os destaques desta edição do Radar PPV! Promoções de acúmulo de pontos ¹ pontos por dólar. Promoções de transferência de pontos Compra…",
+   "fonte": "Pontos pra Voar",
+   "data": "Wed, 23 Dec 2026 23:00:32 +0000",
+   "lido_em": "2026-12-23T23:26-03:00"
   }
  ],
  "rotas": [],
@@ -3145,9 +3148,31 @@
  ],
  "bot_username": "vm_passagens_bot",
  "painel": {
-  "atualizado": "2026-12-23T18:59-03:00",
+  "atualizado": "2026-12-23T23:26-03:00",
   "bot": "vm_passagens_bot",
   "promocoes": [
+   {
+    "titulo": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 23 de dezembro de 2026",
+    "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-23-dezembro-2026/",
+    "fonte": "Pontos pra Voar",
+    "tipo": "bonus",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-23T20:00-03:00"
+   },
+   {
+    "titulo": "Últimas horas! Sam’s Club oferece 50% de desconto na assinatura anual e cupom de R$ 70 OFF",
+    "link": "https://pontospravoar.com/ultimas-horas-sams-club-oferece-50-de-desconto-na-assinatura-anual-e-cupom-de-r-70-off/",
+    "fonte": "Pontos pra Voar",
+    "tipo": "indefinido",
+    "preco": null,
+    "milhas": null,
+    "eh_milhas": false,
+    "bate": false,
+    "publicado": "2026-12-23T19:30-03:00"
+   },
    {
     "titulo": "Delícia de Natal! Latam repete ação e dará 50 mil fatias de panetone aos passageiros amanhã e sexta",
     "link": "https://www.melhoresdestinos.com.br/latam-panetone-a-bordo.html",
@@ -4214,28 +4239,6 @@
     "eh_milhas": true,
     "bate": false,
     "publicado": "2026-12-21T08:00-03:00"
-   },
-   {
-    "titulo": "Iberia revela menu de Natal com até 100 mil Avios em fatias de roscón",
-    "link": "https://passageirodeprimeira.com/iberia-revela-menu-de-natal-com-ate-100-mil-avios-em-fatias-de-roscon/",
-    "fonte": "Passageiro de Primeira",
-    "tipo": "internacional",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-20T19:05-03:00"
-   },
-   {
-    "titulo": "United Airlines estreará Airbus A321 Coastliner para voos transcontinentais em janeiro",
-    "link": "https://passageirodeprimeira.com/united-airlines-estreara-airbus-a321-coastliner-voos-transcontinentais-janeiro/",
-    "fonte": "Passageiro de Primeira",
-    "tipo": "indefinido",
-    "preco": null,
-    "milhas": null,
-    "eh_milhas": false,
-    "bate": false,
-    "publicado": "2026-12-20T18:10-03:00"
    }
   ],
   "fontes": {
