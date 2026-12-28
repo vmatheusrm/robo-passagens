@@ -2119,19 +2119,11 @@
   "https://pontospravoar.com/?p=157119",
   "https://passageirodeprimeira.com/?p=594776",
   "https://passageirodeprimeira.com/?p=593687",
-  "https://passageirodeprimeira.com/?p=594699"
+  "https://passageirodeprimeira.com/?p=594699",
+  "https://pontospravoar.com/?p=157149"
  ],
  "feeds_iniciados": true,
  "recentes": [
-  {
-   "id": "https://pontospravoar.com/?p=156627",
-   "titulo": "Viaje pelo Norte do Brasil! Encontre hotéis a partir de R$ 126",
-   "link": "https://pontospravoar.com/viaje-pelo-norte-do-brasil-encontre-hoteis-a-partir-de-126-reais/",
-   "texto": "Se você pretende viajar pelo Norte do país, vale conferir esta seleção de hospedagens! Há hotéis com diárias a partir de R$ 126, uma oportunidade para economizar no planejamento da viagem. Veja os detalhes e escolha seu próximo destino! Hotéis Accor no Norte do Brasil Abaixo, você confere a lista de hotéis. Para pesquisar outros…",
-   "fonte": "Pontos pra Voar",
-   "data": "Wed, 23 Dec 2026 15:00:56 +0000",
-   "lido_em": "2026-12-23T14:10-03:00"
-  },
   {
    "id": "https://pontospravoar.com/?p=156464",
    "titulo": "GOL consegue garantia para financiamento de até R$ 2,66 bilhões junto ao BNDES",
@@ -3202,6 +3194,15 @@
    "fonte": "Passageiro de Primeira",
    "data": "Sun, 27 Dec 2026 20:45:33 +0000",
    "lido_em": "2026-12-27T18:07-03:00"
+  },
+  {
+   "id": "https://pontospravoar.com/?p=157149",
+   "titulo": "Agora ou nunca! Semana do Milheiro – 21 a 27 de dezembro",
+   "link": "https://pontospravoar.com/agora-ou-nunca-semana-milheiro-21-a-27-dezembro/",
+   "texto": "Última disputa publicada no ano de 2026 (a que encerra a batalha sairá semana que vem, já em 2027) e a situação está feia. Começamos com 4 pontos atrás e tentando correr para tirar o prejuízo. Será que ainda dá tempo? É agora ou nunca se ainda quisermos ter alguma chance. Semana do Milheiro Caso…",
+   "fonte": "Pontos pra Voar",
+   "data": "Sun, 27 Dec 2026 21:00:49 +0000",
+   "lido_em": "2026-12-27T22:20-03:00"
   }
  ],
  "rotas": [],
@@ -3229,7 +3230,7 @@
  ],
  "bot_username": "vm_passagens_bot",
  "painel": {
-  "atualizado": "2026-12-27T18:07-03:00",
+  "atualizado": "2026-12-27T22:20-03:00",
   "bot": "vm_passagens_bot",
   "promocoes": [
    {
