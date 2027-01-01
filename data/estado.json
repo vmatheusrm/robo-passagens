@@ -2241,19 +2241,11 @@
   "https://passageirodeprimeira.com/?p=595294",
   "https://passageirodeprimeira.com/?p=596082",
   "https://passageirodeprimeira.com/?p=595452",
-  "https://passageirodeprimeira.com/?p=596096"
+  "https://passageirodeprimeira.com/?p=596096",
+  "https://passageirodeprimeira.com/?p=595973"
  ],
  "feeds_iniciados": true,
  "recentes": [
-  {
-   "id": "https://pontospravoar.com/?p=157162",
-   "titulo": "Hotéis em São Paulo com piscina: aproveite diárias a partir de R$ 287",
-   "link": "https://pontospravoar.com/hoteis-sao-paulo-piscina-aproveite-diarias-287-reais/",
-   "texto": "Está planejando uma viagem a São Paulo e procura uma hospedagem com piscina? Reunimos opções de hotéis na capital paulista com diárias a partir de R$ 287. Confira as alternativas disponíveis, compare os preços e escolha a acomodação que melhor combina com seu roteiro! Hotéis com piscina em São Paulo Estes são os hotéis da…",
-   "fonte": "Pontos pra Voar",
-   "data": "Mon, 28 Dec 2026 12:15:27 +0000",
-   "lido_em": "2026-12-28T16:29-03:00"
-  },
   {
    "id": "https://pontospravoar.com/?p=157169",
    "titulo": "Alerta de passagens PPV! Viaje pelo Brasil a partir de 4.700 pontos Azul Fidelidade",
@@ -3324,6 +3316,15 @@
    "fonte": "Passageiro de Primeira",
    "data": "Thu, 31 Dec 2026 19:20:59 +0000",
    "lido_em": "2026-12-31T18:19-03:00"
+  },
+  {
+   "id": "https://passageirodeprimeira.com/?p=595973",
+   "titulo": "Trecho para Cancún a partir de 69 mil milhas Smiles + taxas",
+   "link": "https://passageirodeprimeira.com/trecho-cancun-a-partir-69-mil-milhas-smiles-taxas/",
+   "texto": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes ida e volta entre Brasília (BSB) e Cancún (CUN). Os voos são operados pela Copa Airlines e a emissão pode ser feita a partir de 69.900 milhas Smiles + taxas o trecho. Confira! O post Trecho para Cancún a partir de 69 mil milhas Smiles + taxas apareceu primeiro em Passageiro de Primeira .",
+   "fonte": "Passageiro de Primeira",
+   "data": "Thu, 31 Dec 2026 21:20:11 +0000",
+   "lido_em": "2026-12-31T23:03-03:00"
   }
  ],
  "rotas": [],
@@ -3351,9 +3352,20 @@
  ],
  "bot_username": "vm_passagens_bot",
  "painel": {
-  "atualizado": "2026-12-31T18:19-03:00",
+  "atualizado": "2026-12-31T23:03-03:00",
   "bot": "vm_passagens_bot",
   "promocoes": [
+   {
+    "titulo": "Trecho para Cancún a partir de 69 mil milhas Smiles + taxas",
+    "link": "https://passageirodeprimeira.com/trecho-cancun-a-partir-69-mil-milhas-smiles-taxas/",
+    "fonte": "Passageiro de Primeira",
+    "tipo": "internacional",
+    "preco": null,
+    "milhas": 69000.0,
+    "eh_milhas": true,
+    "bate": false,
+    "publicado": "2026-12-31T18:20-03:00"
+   },
    {
     "titulo": "Azul prorroga pontuação de até 5,25 pontos por dólar gasto no cartão Azul Itaú até março",
     "link": "https://passageirodeprimeira.com/azul-prorroga-pontuacao-de-ate-525-pontos-por-dolar-gasto-no-cartao-azul-itau-ate-marco-2/",
